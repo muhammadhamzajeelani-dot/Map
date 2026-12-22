@@ -1,0 +1,8 @@
+{
+  "name": "Grove City Streets",
+  "description": "An open-world 3D city game featuring a detailed Los Santos-inspired map with Grove Cul-de-Sac, downtown skyline, beach boardwalk, drivable cars, missions, and a customizable CJ-style character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
